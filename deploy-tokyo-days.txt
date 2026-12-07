@@ -1,0 +1,2 @@
+Landing page: https://swn6rdzvs7-creator.github.io/cloud-japanese/
+Deploy by merging this pull request to main. Original site remains on main until merge.
