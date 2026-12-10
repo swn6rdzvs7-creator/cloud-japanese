@@ -1,0 +1,4 @@
+Kana stroke order data: KanjiVG by Ulrich Apel and contributors.
+Version: r20250816, https://github.com/KanjiVG/kanjivg/tree/r20250816
+License (data and JSON adaptation): CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
+Changes: extracted the ordered paths for 92 basic kana into the separate kana-strokes.js file; the stroke paths are not altered. Source SVGs: kanji/ followed by the Unicode code point in lowercase five-digit hex, then .svg.

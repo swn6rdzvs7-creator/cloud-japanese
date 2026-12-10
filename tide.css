@@ -1,0 +1,23 @@
+.tide-copy{color:#ecf3f9;line-height:1.58}
+.tide-board{isolation:isolate;position:relative;padding:clamp(.4rem,2vw,.9rem);background:#133748 url('./art/tide-pool.webp') center/cover;border:1px solid #98c6d77a;border-radius:.4rem;outline-offset:2px;touch-action:none;max-width:620px;margin:auto}
+.tide-grid{position:relative;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));grid-template-rows:repeat(7,minmax(0,1fr));width:100%;height:clamp(180px,45vh,365px);gap:0;user-select:none;background:#0e334c26}
+.tide-cell{min-width:0;min-height:0;cursor:pointer;text-align:center;display:grid;place-items:center;font-size:clamp(.58rem,2.3vw,.82rem);font-weight:700;color:#221b15;border:1px solid transparent;border-radius:25% 32% 26% 35%;line-height:1.05}
+.tide-cell:not([data-tile="~"]){background:linear-gradient(155deg,#e1caaaef,#997f5de8 72%,#675b49ef);border-color:#ffedba86;box-shadow:inset 0 -3px #493e3660}
+.tide-cell[data-tile="B"]{background:repeating-linear-gradient(160deg,#92623c 0 5px,#b48454 5px 10px);color:#fff4d0}
+.tide-cell[data-tile="S"]{background:#bd9066;border-color:#f2d6a5}
+.tide-cell[data-tile="P"]{border:2px solid #86d1fd;background-color:#e7e8d3}
+.high .tide-cell[data-tile="A"]{background:repeating-linear-gradient(23deg,#1167859c 0 3px,#214f71b5 3px 5px);border-color:#73ddff5c;box-shadow:inset 0 0 18px #0e4660;cursor:not-allowed}
+.tide-token{position:absolute;z-index:2;pointer-events:none;display:grid;place-items:center;left:calc((var(--tx) + .5)*100%/9);top:calc((var(--ty) + .5)*100%/7);transform:translate(-50%,-50%);width:clamp(27px,8vw,39px);aspect-ratio:1;background:#205583;color:white;border-radius:50%;border:2px solid #c9e8ff;box-shadow:0 3px 0 #0a1d30a8;transition:left .105s ease-out,top .105s ease-out;font-weight:700}
+.tide-pad{display:grid;width:min(100%,204px);grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:.6rem auto .25rem;touch-action:none;user-select:none}
+.tide-step{border:1px solid #739cb9;color:#ebf9ff;background:#213950;font-size:1.25rem;border-radius:.35rem;min-height:43px;font-weight:700}
+.tide-step:first-child{grid-column:2}.tide-step:nth-child(2){grid-column:1}.tide-step:active{background:#365b7e}
+.tide-feedback{min-height:1.55em;color:#ffdf98;line-height:1.45}
+.tide-duo,.tide-tools{display:flex;gap:.5rem;flex-wrap:wrap}
+.tide-duo>*{flex:1 1 120px}.tide-teach{border-top:1px solid #7da5c666;padding:.65rem 0}
+.tide-lane{height:clamp(104px,24vh,160px);position:relative;display:flex;justify-content:space-between;align-items:center;gap:5px;background:#17394e url('./art/tide-pool.webp') center 65%/cover;padding:.7rem;margin:.65rem 0;border:1px solid #8cbad275;overflow:hidden;border-radius:.5rem}
+.tide-lane.station-lane{background-image:linear-gradient(#0a1e2f66,#0a1e2f66),url('./art/chapter7-train.webp')}
+.tide-door{position:relative;align-self:stretch;z-index:1;padding:.35rem;min-width:55px;max-width:32%;background:#11263bd9;color:#eaf5ff;border:1px solid #bfd6e5c7;border-radius:.35rem}
+.tide-door.guided{outline:2px solid #ffdc90;outline-offset:2px}.tide-lane-player{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);background:#275682;color:white;padding:.35rem .52rem;border:2px solid #d8eeff;border-radius:1.1rem;pointer-events:none;transition:left .23s ease-out}
+.walk-left .tide-lane-player{left:16%}.walk-right .tide-lane-player{left:84%}
+@media (prefers-reduced-motion:reduce){.tide-token,.tide-lane-player{transition:none}}
+@media (max-height:560px){.tide-grid{height:clamp(130px,40vh,225px)}.tide-step{min-height:40px}}

@@ -1,0 +1,28 @@
+#stage[data-room=c8Hall] #scenery{background-image:url('./art/chapter8-hall.webp');background-position:center 60%}
+#stage[data-room=c8Club] #scenery{background-image:url('./art/chapter8-club.webp');background-position:center 58%}
+#stage[data-room^=c8] #rain{display:none}
+.camp-actor{position:absolute;z-index:4;left:56%;bottom:10%;width:clamp(44px,13%,106px);padding:0;border:0;background:none;cursor:pointer}
+#stage[data-room=c8Club] .camp-actor{left:68%;bottom:11%}
+.camp-actor img{display:block;width:100%;filter:drop-shadow(0 4px 3px #100e1b80)}
+.camp-actor span{display:inline-block;padding:.1rem .38rem;background:#172a43;color:#fff;font-size:.85rem}
+.camp-actor[hidden]{display:none!important}
+.camp-slip{background:#e8dbc1;color:#293b4d;padding:.85rem 1rem;border-left:4px solid #ae8551}
+.camp-slip p,.camp-copy,.camp-feedback{line-height:1.55;margin:.35rem 0}
+.camp-slip small,.camp-guide small{letter-spacing:.06em;font-size:.83rem}
+.camp-guide{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem;margin:.6rem 0}
+.camp-guide section{padding:.6rem;border:1px solid #6c8ca9;background:#1d3047;line-height:1.55}
+.camp-guide strong,.camp-guide span{display:block;overflow-wrap:anywhere}
+.camp-guide strong,.camp-ja{color:#ffdfac;font-size:1.15rem}
+.camp-old strong{text-decoration:line-through}
+.camp-strip{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem;padding:.55rem 0}
+.camp-chips{display:flex;flex-wrap:wrap;gap:.35rem;margin:.65rem 0}
+.camp-slot,.camp-chip{border:1px solid #7592ae;border-radius:4px;background:#233b56;color:white;min-height:44px;padding:.38rem .5rem;font-size:1rem}
+.camp-slot{border-style:dashed}
+.camp-chip[aria-pressed=true]{background:#ead7af;color:#14283b}
+.camp-feedback:not(:empty){padding:.45rem .55rem;border-left:3px solid #d5a55e;color:#ffdfa8}
+.camp-actor{width:clamp(58px,15%,110px);bottom:8%}
+#stage[data-room=c8Club] .camp-actor{bottom:8%}
+.camp-gallery{display:flex;flex-wrap:wrap;gap:.5rem;margin:.65rem 0}
+.camp-photo{flex:1 0 6rem;max-width:11rem;border:1px solid #9a866a;padding:.3rem .3rem .45rem;color:#2c3441;background:#e7ddca;text-align:left}
+.camp-photo img,.camp-print img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:.3rem}
+.camp-print{max-width:19rem;margin:.2rem 0;padding:.35rem;background:#e7ddca}

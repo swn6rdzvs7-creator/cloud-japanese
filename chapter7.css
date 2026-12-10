@@ -1,0 +1,15 @@
+#stage[data-room=c7Shore] #scenery{background-image:url('./art/chapter7-shore.webp');background-position:center 64%}
+#stage[data-room=c7Shop] #scenery{background-image:url('./art/chapter7-shop.webp');background-position:center 78%}
+#stage[data-room=c7Train] #scenery{background-image:url('./art/chapter7-train.webp');background-position:center 68%}
+#stage[data-room^=c7] #rain{display:none}
+.sea-note{line-height:1.6;color:#e3eef9}
+.sea-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,142px),1fr));gap:.65rem}
+.sea-word,.sea-print{padding:.65rem .18rem .5rem;border-top:1px solid #91aad36e;line-height:1.5}
+.sea-word strong,.sea-print strong{display:block;color:#ffe0a4;font-size:1.1rem;overflow-wrap:anywhere}
+.sea-word small,.sea-print small{display:block;color:#a9bed7;overflow-wrap:anywhere}
+.sea-word p{margin:.3rem 0;font-size:.95rem}
+#dlg-body [aria-pressed=true]{border-color:#9acaff}
+#dlg-body button .sb-shared-shot{display:block;margin:0 0 .35rem;max-width:15rem}
+.sea-recap{display:grid;gap:.75rem}
+.sea-recap .sb-shared-shot{display:block;max-width:30rem}
+.sea-window{display:block;width:min(100%,25rem);max-height:48vh;object-fit:contain;margin:.5rem auto .85rem;background:#0e1b29}

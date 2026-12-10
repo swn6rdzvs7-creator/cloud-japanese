@@ -1,0 +1,597 @@
+Tokyo Days — 真人日语发音录音
+Fukujinzuke (Lingua Libre / Wikimedia Commons) and Kanji alive contributors.
+Some files use the Kitsunebi adaptation (trimmed silence, normalized loudness, and converted to mono MP3). Others were converted directly from the original WAV to mono MP3 with silence trimmed and loudness normalized.
+Kitsunebi audio credits and source manifest: https://www.kitsunebi.study/licenses/ | https://www.kitsunebi.study/audio/manifest.json
+Kanji alive original materials: https://github.com/kanjialive/kanji-data-media
+For を／ヲ (the modern Japanese particle), the game uses the same o recording as お／オ.
+
+human-kana-3042.mp3 — あ
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82.wav&oldid=1283584846 (LL-Q5287 (jpn)-Fukujinzuke-あ.wav)
+
+human-kana-3044.mp3 — い
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%84.wav&oldid=1289619605 (LL-Q5287 (jpn)-Fukujinzuke-い.wav)
+
+human-kana-3046.mp3 — う
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%86.wav&oldid=1283611643 (LL-Q5287 (jpn)-Fukujinzuke-う.wav)
+
+human-kana-3048.mp3 — え
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%88.wav&oldid=1283599139 (LL-Q5287 (jpn)-Fukujinzuke-え.wav)
+
+human-kana-304a.mp3 — お
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8A.wav&oldid=1283597864 (LL-Q5287 (jpn)-Fukujinzuke-お.wav)
+
+human-kana-304b.mp3 — か
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8B.wav&oldid=1283597255 (LL-Q5287 (jpn)-Fukujinzuke-か.wav)
+
+human-kana-304d.mp3 — き
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8D.wav&oldid=1283583324 (LL-Q5287 (jpn)-Fukujinzuke-き.wav)
+
+human-kana-304f.mp3 — く
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8F.wav&oldid=1283610673 (LL-Q5287 (jpn)-Fukujinzuke-く.wav)
+
+human-kana-3051.mp3 — け
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%91.wav&oldid=1288807586 (LL-Q5287 (jpn)-Fukujinzuke-け.wav)
+
+human-kana-3053.mp3 — こ
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%93.wav&oldid=1283603928 (LL-Q5287 (jpn)-Fukujinzuke-こ.wav)
+
+human-kana-3055.mp3 — さ
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%95.wav&oldid=1283610676 (LL-Q5287 (jpn)-Fukujinzuke-さ.wav)
+
+human-kana-3057.mp3 — し
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%97.wav&oldid=1283586891 (LL-Q5287 (jpn)-Fukujinzuke-し.wav)
+
+human-kana-3059.mp3 — す
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%99.wav&oldid=1283610683 (LL-Q5287 (jpn)-Fukujinzuke-す.wav)
+
+human-kana-305b.mp3 — せ
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%9B.wav&oldid=1288810448 (LL-Q5287 (jpn)-Fukujinzuke-せ.wav)
+
+human-kana-305d.mp3 — そ
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%9D.wav&oldid=1288818236 (LL-Q5287 (jpn)-Fukujinzuke-そ.wav)
+
+human-kana-305f.mp3 — た
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%9F.wav&oldid=1288804868 (LL-Q5287 (jpn)-Fukujinzuke-た.wav)
+
+human-kana-3061.mp3 — ち
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%A1.wav&oldid=1283611111 (LL-Q5287 (jpn)-Fukujinzuke-ち.wav)
+
+human-kana-3064.mp3 — つ
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%A4.wav&oldid=1288804872 (LL-Q5287 (jpn)-Fukujinzuke-つ.wav)
+
+human-kana-3066.mp3 — て
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%A6.wav&oldid=1283587414 (LL-Q5287 (jpn)-Fukujinzuke-て.wav)
+
+human-kana-3068.mp3 — と
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%A8.wav&oldid=1283597404 (LL-Q5287 (jpn)-Fukujinzuke-と.wav)
+
+human-kana-306a.mp3 — な
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%AA.wav&oldid=1283601130 (LL-Q5287 (jpn)-Fukujinzuke-な.wav)
+
+human-kana-306b.mp3 — に
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%83%8B.wav&oldid=1289156632 (LL-Q5287 (jpn)-Fukujinzuke-ニ.wav)
+
+human-kana-306c.mp3 — ぬ
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%AC.wav&oldid=1288820163 (LL-Q5287 (jpn)-Fukujinzuke-ぬ.wav)
+
+human-kana-306d.mp3 — ね
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%AD.wav&oldid=1283611120 (LL-Q5287 (jpn)-Fukujinzuke-ね.wav)
+
+human-kana-306e.mp3 — の
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%AE.wav&oldid=1283592340 (LL-Q5287 (jpn)-Fukujinzuke-の.wav)
+
+human-kana-306f.mp3 — は
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%AF.wav&oldid=1283593624 (LL-Q5287 (jpn)-Fukujinzuke-は.wav)
+
+human-kana-3072.mp3 — ひ
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%B2.wav&oldid=1283604836 (LL-Q5287 (jpn)-Fukujinzuke-ひ.wav)
+
+human-kana-3075.mp3 — ふ
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%B5.wav&oldid=1283605351 (LL-Q5287 (jpn)-Fukujinzuke-ふ.wav)
+
+human-kana-3078.mp3 — へ
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%B8.wav&oldid=1283601466 (LL-Q5287 (jpn)-Fukujinzuke-へ.wav)
+
+human-kana-307b.mp3 — ほ
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%BB.wav&oldid=1288804898 (LL-Q5287 (jpn)-Fukujinzuke-ほ.wav)
+
+human-kana-307e.mp3 — ま
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%BE.wav&oldid=1288810469 (LL-Q5287 (jpn)-Fukujinzuke-ま.wav)
+
+human-kana-307f.mp3 — み
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%BF.wav&oldid=1288807597 (LL-Q5287 (jpn)-Fukujinzuke-み.wav)
+
+human-kana-3080.mp3 — む
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%80.wav&oldid=1288823874 (LL-Q5287 (jpn)-Fukujinzuke-む.wav)
+
+human-kana-3081.mp3 — め
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%81.wav&oldid=1283605640 (LL-Q5287 (jpn)-Fukujinzuke-め.wav)
+
+human-kana-3082.mp3 — も
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%82.wav&oldid=1283611127 (LL-Q5287 (jpn)-Fukujinzuke-も.wav)
+
+human-kana-3084.mp3 — や
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%84.wav&oldid=1283601632 (LL-Q5287 (jpn)-Fukujinzuke-や.wav)
+
+human-kana-3086.mp3 — ゆ
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%86.wav&oldid=1288820176 (LL-Q5287 (jpn)-Fukujinzuke-ゆ.wav)
+
+human-kana-3088.mp3 — よ
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%88.wav&oldid=1288807601 (LL-Q5287 (jpn)-Fukujinzuke-よ.wav)
+
+human-kana-3089.mp3 — ら
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%89.wav&oldid=1288810472 (LL-Q5287 (jpn)-Fukujinzuke-ら.wav)
+
+human-kana-308a.mp3 — り
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%8A.wav&oldid=1288820179 (LL-Q5287 (jpn)-Fukujinzuke-り.wav)
+
+human-kana-308b.mp3 — る
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%8B.wav&oldid=1288807616 (LL-Q5287 (jpn)-Fukujinzuke-る.wav)
+
+human-kana-308c.mp3 — れ
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%8C.wav&oldid=1288807625 (LL-Q5287 (jpn)-Fukujinzuke-れ.wav)
+
+human-kana-308d.mp3 — ろ
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%8D.wav&oldid=1288807629 (LL-Q5287 (jpn)-Fukujinzuke-ろ.wav)
+
+human-kana-308f.mp3 — わ
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%8F.wav&oldid=1283587134 (LL-Q5287 (jpn)-Fukujinzuke-わ.wav)
+
+human-kana-3092.mp3 — お
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8A.wav&oldid=1283597864 (LL-Q5287 (jpn)-Fukujinzuke-お.wav)
+
+human-kana-3093.mp3 — ん
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%93.wav&oldid=1283611142 (LL-Q5287 (jpn)-Fukujinzuke-ん.wav)
+
+human-ame.mp3 — 雨
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (u-ame_06_e.opus)
+
+human-mado.mp3 — 窓
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (mado_06_c.opus)
+
+human-denki.mp3 — 電気
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (den(wa)_06_e.opus)
+
+human-gyunyu.mp3 — 牛乳
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (gyuu-ushi_06_a.opus)
+
+human-arigato.mp3 — ありがとう
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86.wav&oldid=1289617588 (LL-Q5287 (jpn)-Fukujinzuke-ありがとう.wav)
+
+human-fukuro.mp3 — 袋
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (fukuro_06_b.opus)
+
+human-sumimasen.mp3 — すみません
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%99%E3%81%BF%E3%81%BE%E3%81%9B%E3%82%93.wav&oldid=1289168366 (LL-Q5287 (jpn)-Fukujinzuke-すみません.wav)
+
+human-hyaku.mp3 — 百
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (hyaku-momo_06_a.opus)
+
+human-tea.mp3 — お茶
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (cha_06_d.opus)
+
+human-kippu.mp3 — 切符
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (setsu-ki(ru)_06_j.opus)
+
+human-nani.mp3 — 何
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (nani_06_b.opus)
+
+human-kudasai.mp3 — ください
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/wiki/File:LL-Q5287_%28jpn%29-Fukujinzuke-%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84.wav (LL-Q5287_(jpn)-Fukujinzuke-ください.wav)
+
+human-taberu.mp3 — 食べる
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/wiki/File:LL-Q5287_%28jpn%29-Fukujinzuke-%E9%A3%9F%E3%81%B9%E3%82%8B.wav (LL-Q5287_(jpn)-Fukujinzuke-食べる.wav)
+
+Synthetic vocabulary additions / 合成发音（仅以下文件）
+Kokoro-82M v1.0 (voice jf_alpha), hexgrad, Apache-2.0, https://huggingface.co/hexgrad/Kokoro-82M, with ONNX conversion by ONNX Community https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX. Trimmed leading/trailing silence and normalized active RMS around -19 dBFS, encoded to mono MP3. The model is not distributed here.
+synth-onigiri.mp3 — おにぎり（おにぎり）
+synth-wakatta.mp3 — わかった（わかった）
+synth-okaeri.mp3 — おかえり（おかえり）
+synth-irasshai.mp3 — いらっしゃいませ（いらっしゃいませ）
+synth-ikura.mp3 — いくら（いくら）
+synth-ippai.mp3 — いっぱい（いっぱい）
+synth-mouichido.mp3 — もう一度お願いします（もういちどおねがいします）
+synth-aisu.mp3 — アイス（あいす）
+synth-tadaima.mp3 — ただいま（ただいま）
+
+Chapter 3 additions
+
+human-c3-eki.mp3 — 駅（えき）
+Kanji alive speakers via Kitsunebi MP3 adaptation | CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip ((kaku)eki_06_a.opus; kanji-data-media e1e24d39fc43, audio archive SHA-256 b3ee4c740d73fa3e)
+
+human-c3-tsugi.mp3 — 次（つぎ）
+Kanji alive speakers via Kitsunebi MP3 adaptation | CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (tsugi_06_h.opus; kanji-data-media e1e24d39fc43, audio archive SHA-256 b3ee4c740d73fa3e)
+
+human-c3-oriru.mp3 — 降りる（おりる）
+Kanji alive speakers via Kitsunebi MP3 adaptation | CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (kou-fu(ru)_06_g.opus; kanji-data-media e1e24d39fc43, audio archive SHA-256 b3ee4c740d73fa3e)
+
+human-c3-densha.mp3 — 電車（でんしゃ）
+Kanji alive speakers via Kitsunebi MP3 adaptation | CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (den(wa)_06_g.opus; kanji-data-media e1e24d39fc43, audio archive SHA-256 b3ee4c740d73fa3e)
+
+synth-c3-bansen.mp3 — 番線
+Kokoro-82M v1.0, voice jf_alpha; see Synthetic vocabulary additions above.
+
+synth-c3-rail-next.mp3 — 次は千葉みなとです。
+Kokoro-82M v1.0, voice jf_alpha; see Synthetic vocabulary additions above.
+
+synth-c3-opt-tokyo.mp3 — 東京行きです。
+Kokoro-82M v1.0, voice jf_alpha; see Synthetic vocabulary additions above.
+
+Kana example words / 五十音例词
+Audio from Kitsunebi MP3 adaptations of the Kanji alive and Lingua Libre recordings credited below; no further modification. https://www.kitsunebi.study/audio/manifest.json
+
+human-example-3044.mp3 — 犬
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (inu_06_c.opus)
+
+human-example-3046.mp3 — 海
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (kai-umi_06_f.opus)
+
+human-example-304f.mp3 — 靴
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (kutsu_06_c.opus)
+
+human-example-3051.mp3 — 煙
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (kemu(i)_06_g.opus)
+
+human-example-3053.mp3 — 声
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (koe_06_g.opus)
+
+human-example-3055.mp3 — 魚
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (uo_06_j.opus)
+
+human-example-3057.mp3 — 塩
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (en-shio_06_f.opus)
+
+human-example-3059.mp3 — 寿司
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip ((su)shi_06_g.opus)
+
+human-example-305b.mp3 — 背中
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (somu(ku)_06_e.opus)
+
+human-example-305d.mp3 — 空
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (sora_06_f.opus)
+
+human-example-305f.mp3 — 卵
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (tamago_06_g.opus)
+
+human-example-3061.mp3 — 地図
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (zu-haka(ru)_06_a.opus)
+
+human-example-3064.mp3 — 机
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (tsukue_06_b.opus)
+
+human-example-3066.mp3 — 手紙
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (te_06_e.opus)
+
+human-example-3068.mp3 — 時計
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (kei-haka(ru)_06_a.opus)
+
+human-example-306a.mp3 — 名前
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (mae_06_f.opus)
+
+human-example-306c.mp3 — 布
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (nuno_06_j.opus)
+
+human-example-306d.mp3 — 猫
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (neko_06_b.opus)
+
+human-example-306e.mp3 — 飲む
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (in-no(mu)_06_d.opus)
+
+human-example-306f.mp3 — 花
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (hana(bi)_06_f.opus)
+
+human-example-3072.mp3 — 昼
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (hiru_06_b.opus)
+
+human-example-3078.mp3 — 部屋
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (oku-ya_06_g.opus)
+
+human-example-307b.mp3 — 星
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (hoshi_06_i.opus)
+
+human-example-307f.mp3 — 水
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (mizu_06_f.opus)
+
+human-example-3080.mp3 — 虫
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (mushi_06_g.opus)
+
+human-example-3081.mp3 — 目
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (moku-me_06_d.opus)
+
+human-example-3082.mp3 — 桃
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E6%A1%83.wav&oldid=1288821516 (LL-Q5287 (jpn)-Fukujinzuke-桃.wav)
+
+human-example-3084.mp3 — 山
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (yama_06_e.opus)
+
+human-example-3086.mp3 — 雪
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (setsu-yuki_06_d.opus)
+
+human-example-3088.mp3 — 夜
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (yoru_06_j.opus)
+
+human-example-308b.mp3 — 留守
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://media.kanjialive.com/examples_audio/audio-opus.zip (ryuu-to(meru)_06_f.opus)
+
+human-example-30ab.mp3 — カメラ
+葵心 | CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-%E8%91%B5%E5%BF%83-%E3%82%AB%E3%83%A1%E3%83%A9.wav&oldid=1219691058 (LL-Q5287 (jpn)-葵心-カメラ.wav)
+
+human-example-30b1.mp3 — ケーキ
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%B1%E3%83%BC%E3%82%AD.wav&oldid=1288832662 (LL-Q5287 (jpn)-Fukujinzuke-ケーキ.wav)
+
+human-example-30b3.mp3 — コーヒー
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC.wav&oldid=1283541572 (LL-Q5287 (jpn)-Fukujinzuke-コーヒー.wav)
+
+human-example-30bf.mp3 — タクシー
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%BF%E3%82%AF%E3%82%B7%E3%83%BC.wav&oldid=1289089471 (LL-Q5287 (jpn)-Fukujinzuke-タクシー.wav)
+
+human-example-30c8.mp3 — トマト
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%83%88%E3%83%9E%E3%83%88.wav&oldid=1288833632 (LL-Q5287 (jpn)-Fukujinzuke-トマト.wav)
+
+human-example-30ca.mp3 — ナイフ
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%83%8A%E3%82%A4%E3%83%95.wav&oldid=1288820235 (LL-Q5287 (jpn)-Fukujinzuke-ナイフ.wav)
+
+human-example-30db.mp3 — ホテル
+Higa4 | CC0-1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Higa4-%E3%83%9B%E3%83%86%E3%83%AB.wav&oldid=742798470 (LL-Q5287 (jpn)-Higa4-ホテル.wav)
+
+human-example-30df.mp3 — ミルク
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%83%9F%E3%83%AB%E3%82%AF.wav&oldid=1288833681 (LL-Q5287 (jpn)-Fukujinzuke-ミルク.wav)
+
+human-example-30ec.mp3 — レモン
+Fukujinzuke | CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-Fukujinzuke-%E3%83%AC%E3%83%A2%E3%83%B3.wav&oldid=1288833690 (LL-Q5287 (jpn)-Fukujinzuke-レモン.wav)
+
+Chapter 5 · word recordings
+human-c5-sakura.mp3 — 桜（さくら）
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 | sakura(nbou)_06_b.opus
+https://media.kanjialive.com/examples_audio/audio-opus.zip
+Adaptation by Kitsunebi: https://www.kitsunebi.study/audio/eed86d5dcfff.mp3
+
+human-c5-hanami.mp3 — 花見（はなみ）
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 | ken-mi(ru)_06_k.opus
+https://media.kanjialive.com/examples_audio/audio-opus.zip
+Adaptation by Kitsunebi: https://www.kitsunebi.study/audio/1eb32817b3f3.mp3
+
+human-c5-koen.mp3 — 公園（こうえん）
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 | ooyake_06_a.opus
+https://media.kanjialive.com/examples_audio/audio-opus.zip
+Adaptation by Kitsunebi: https://www.kitsunebi.study/audio/1d2e2e3832ac.mp3
+
+human-c5-hare.mp3 — 晴れ（はれ）
+葵心 | CC0-1.0 | LL-Q5287 (jpn)-葵心-晴れ.wav
+https://commons.wikimedia.org/w/index.php?title=File:LL-Q5287_(jpn)-%E8%91%B5%E5%BF%83-%E6%99%B4%E3%82%8C.wav&oldid=951818592
+Adaptation by Kitsunebi: https://www.kitsunebi.study/audio/6c3ea73cbc02.mp3
+
+human-c5-suki.mp3 — 好き（すき）
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 | kou-su(ki)_06_e.opus
+https://media.kanjialive.com/examples_audio/audio-opus.zip
+Adaptation by Kitsunebi: https://www.kitsunebi.study/audio/2ab3727fe01a.mp3
+
+human-c5-gozen.mp3 — 午前（ごぜん）
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 | mae_06_a.opus
+https://media.kanjialive.com/examples_audio/audio-opus.zip
+Adaptation by Kitsunebi: https://www.kitsunebi.study/audio/1a17d2df2859.mp3
+
+human-c5-gogo.mp3 — 午後（ごご）
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 | ushi(ro)_06_a.opus
+https://media.kanjialive.com/examples_audio/audio-opus.zip
+Adaptation by Kitsunebi: https://www.kitsunebi.study/audio/d16653ac5d12.mp3
+
+human-c5-shashin.mp3 — 写真（しゃしん）
+Kanji alive (native Japanese speakers, not named by the source) | CC-BY-4.0 | sha-utsu(su)_06_a.opus
+https://media.kanjialive.com/examples_audio/audio-opus.zip
+Adaptation by Kitsunebi: https://www.kitsunebi.study/audio/1315c2816a22.mp3
+
+
+Tokyo Days supplementary teaching audio (prologue through Chapter 5)
+Synthetic recordings: Kokoro-82M v1.0, jf_alpha, Japanese. Model and voice distribution: https://huggingface.co/hexgrad/Kokoro-82M and https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX (Apache-2.0). Explicit kana readings with Misaki kana-to-phoneme mapping: https://github.com/hexgrad/misaki (MIT). Audio files are normalized, mono MP3.
+synth-fallback-f9b5782a6f28.mp3 — おやつ（おやつ） · Japanese synthesis
+synth-fallback-bbb6574d7029.mp3 — 傘（かさ） · Japanese synthesis
+synth-fallback-1cbe93b936a4.mp3 — みかん（みかん） · Japanese synthesis
+synth-fallback-08002c6675f7.mp3 — 円（えん） · Japanese synthesis
+synth-fallback-73282a7b9aaa.mp3 — おつり（おつり） · Japanese synthesis
+synth-fallback-433c68371a3d.mp3 — パン（ぱん） · Japanese synthesis
+synth-fallback-f74f66b60829.mp3 — プリン（ぷりん） · Japanese synthesis
+synth-fallback-25757bbf450b.mp3 — 何番線（なんばんせん） · Japanese synthesis
+synth-fallback-1a7cfe61f563.mp3 — ～行き（～ゆき） · Japanese synthesis
+synth-fallback-5592c17e95ea.mp3 — ホット（ほっと） · Japanese synthesis
+synth-fallback-c70197100b1b.mp3 — 店内（てんない） · Japanese synthesis
+synth-fallback-a90ff19f739c.mp3 — 持ち帰り（もちかえり） · Japanese synthesis
+synth-fallback-dcb5ff87f34a.mp3 — きれい（きれい） · Japanese synthesis · Open JTalk Japanese voice
+synth-fallback-ef9afc92783f.mp3 — 静か（しずか） · Japanese synthesis
+synth-fallback-5d10e37a8994.mp3 — 写真を撮りませんか（しゃしんをとりませんか） · Japanese synthesis
+synth-fallback-2f79e1fce542.mp3 — 肉（にく） · Japanese synthesis
+synth-fallback-0bdba7888b3d.mp3 — 来年（らいねん） · Japanese synthesis
+synth-fallback-f24011c239f1.mp3 — 冷蔵庫（れいぞうこ） · Japanese synthesis
+synth-fallback-de07b5383874.mp3 — 六（ろく） · Japanese synthesis
+synth-fallback-dbc879e139da.mp3 — 私（わたし） · Japanese synthesis
+synth-fallback-350740e01f52.mp3 — 水を飲みます（みずを のみます） · Japanese synthesis
+synth-fallback-8159d6749491.mp3 — ウール（ウール） · Japanese synthesis
+synth-fallback-bb1f6eed1108.mp3 — エプロン（エプロン） · Japanese synthesis
+synth-fallback-0349fe3db634.mp3 — オレンジ（オレンジ） · Japanese synthesis
+synth-fallback-6f9e8b6bfca9.mp3 — キウイ（キウイ） · Japanese synthesis
+synth-fallback-9f488a4d521a.mp3 — クッキー（クッキー） · Japanese synthesis
+synth-fallback-04c2cf5dd7c4.mp3 — サラダ（サラダ） · Japanese synthesis
+synth-fallback-774306306127.mp3 — シャツ（シャツ） · Japanese synthesis
+synth-fallback-c3efd63354cb.mp3 — スープ（スープ） · Japanese synthesis
+synth-fallback-c0759f1e6952.mp3 — セーター（セーター） · Japanese synthesis
+synth-fallback-ccdc33c4fe8b.mp3 — ソファ（ソファ） · Japanese synthesis
+synth-fallback-a29a9cd1d35d.mp3 — チーズ（チーズ） · Japanese synthesis
+synth-fallback-e05cb575446b.mp3 — ツナ（ツナ） · Japanese synthesis
+synth-fallback-6ff4e9d438f1.mp3 — テレビ（テレビ） · Japanese synthesis
+synth-fallback-71bdfa9821cb.mp3 — ニュース（ニュース） · Japanese synthesis
+synth-fallback-d1a3d07249db.mp3 — ヌードル（ヌードル） · Japanese synthesis
+synth-fallback-156bae824844.mp3 — ネクタイ（ネクタイ） · Japanese synthesis
+synth-fallback-f476f0590332.mp3 — ノート（ノート） · Japanese synthesis
+synth-fallback-ba10cd83c804.mp3 — ハンカチ（ハンカチ） · Japanese synthesis
+synth-fallback-767b3af42059.mp3 — ヒント（ヒント） · Japanese synthesis
+synth-fallback-4b256d515ce0.mp3 — フルーツ（フルーツ） · Japanese synthesis
+synth-fallback-980035d54176.mp3 — ヘルメット（ヘルメット） · Japanese synthesis
+synth-fallback-939627cad6d5.mp3 — マスク（マスク） · Japanese synthesis
+synth-fallback-cc424a91b1b4.mp3 — ムース（ムース） · Japanese synthesis
+synth-fallback-99fa5c96e07e.mp3 — メモ（メモ） · Japanese synthesis
+synth-fallback-89587fa8aef3.mp3 — モノレール（モノレール） · Japanese synthesis
+synth-fallback-602dda17e832.mp3 — タイヤ（タイヤ） · Japanese synthesis
+synth-fallback-c9c6141f6d14.mp3 — ユニフォーム（ユニフォーム） · Japanese synthesis
+synth-fallback-d4c69a8b18bc.mp3 — ラーメン（ラーメン） · Japanese synthesis
+synth-fallback-b087a907cc41.mp3 — リボン（リボン） · Japanese synthesis
+synth-fallback-69dbb3e571b6.mp3 — ルール（ルール） · Japanese synthesis
+synth-fallback-efd5824f75b7.mp3 — ロボット（ロボット） · Japanese synthesis
+synth-fallback-532d19d45f49.mp3 — ワンピース（ワンピース） · Japanese synthesis
+synth-fallback-620582c9afc5.mp3 — 水ヲ飲ム（ミズヲ ノム） · Japanese synthesis
+synth-fallback-f97642d4309f.mp3 — ペン（ペン） · Japanese synthesis
+synth-fallback-35dc79ed445f.mp3 — 2番線（にばんせん） · Japanese synthesis
+synth-fallback-3e9ae32ed123.mp3 — 静かな公園（しずかな こうえん） · Japanese synthesis
+synth-fallback-b511781d2411.mp3 — きれいな桜（きれいな さくら） · Japanese synthesis
+synth-fallback-c5c3df248eaa.mp3 — お願いします（おねがいします） · Japanese synthesis
+synth-fallback-0a842b482daa.mp3 — 風が強い（かぜがつよい） · Japanese synthesis
+synth-fallback-4261abfc9132.mp3 — りんご（りんご） · Japanese synthesis
+synth-fallback-2b8db40b5fd0.mp3 — イチゴ（イチゴ） · Japanese synthesis
+synth-fallback-c49008d09651.mp3 — ヨーグルト（ヨーグルト） · Japanese synthesis
+synth-fallback-4ce21e346b80.mp3 — すみません。蘇我行きは何番線ですか？（すみません。そがゆき わ なんばんせんですか？） · Japanese synthesis
+synth-fallback-32cdbdf9c308.mp3 — 蘇我行きは2番線です。（そがゆき わ にばんせんです。） · Japanese synthesis
+synth-fallback-0308b248f129.mp3 — ホットコーヒーをお願いします。店内で。（ほっとこーひー お おねがいします。てんないで。） · Japanese synthesis
+synth-fallback-6d3d2afe69d4.mp3 — 冷たいお茶をお願いします。持ち帰りで。（つめたい おちゃ お おねがいします。もちかえりで。） · Japanese synthesis
+synth-fallback-df2783ac201e.mp3 — アイスコーヒーをお願いします。持ち帰りで。（あいすこーひー お おねがいします。もちかえりで。） · Japanese synthesis
+synth-fallback-e211428e4636.mp3 — 温かいお茶をお願いします。店内で。（あたたかい おちゃ お おねがいします。てんないで。） · Japanese synthesis
+synth-fallback-0712f947a9c6.mp3 — アイスコーヒーをお願いします。店内で。（あいすこーひー お おねがいします。てんないで。） · Japanese synthesis
+synth-fallback-42a32536fa92.mp3 — 温かいお茶をお願いします。持ち帰りで。（あたたかい おちゃ お おねがいします。もちかえりで。） · Japanese synthesis
+synth-fallback-157b4043c1e4.mp3 — 午前十時に、公園で会いましょう。（ごぜんじゅうじ に、こうえん で あいましょう。） · Japanese synthesis · Open JTalk Japanese voice
+synth-fallback-5e25d5bc60a3.mp3 — 午後五時に、公園で会いましょう。（ごごごじ に、こうえん で あいましょう。） · Japanese synthesis · Open JTalk Japanese voice
+synth-fallback-1eca5bf5059c.mp3 — 桜がきれいです。（さくら が きれいです。） · Japanese synthesis
+synth-fallback-1d90b40a1e48.mp3 — 桜が好きです。（さくら が すきです。） · Japanese synthesis
+
+Chapter 6 — Japanese synthetic pronunciation via Open JTalk with packaged Japanese Mei voice; authored exact readings, trimmed, normalized and converted to mono MP3.
+synth-c6-ramune.mp3 — ラムネ (ラムネ) · Japanese synthesis
+synth-c6-yatai.mp3 — 屋台 (やたい) · Japanese synthesis
+synth-c6-kingyo.mp3 — 金魚 (きんぎょ) · Japanese synthesis
+synth-c6-ema.mp3 — 絵馬 (えま) · Japanese synthesis
+synth-c6-hito.mp3 — 一つ (ひとつ) · Japanese synthesis
+synth-c6-futa.mp3 — 二つ (ふたつ) · Japanese synthesis
+synth-c6-mi.mp3 — 三つ (みっつ) · Japanese synthesis
+synth-c6-hanabi.mp3 — 花火 (はなび) · Japanese synthesis
+synth-c6-time.mp3 — 七時 (しちじ) · Japanese synthesis
+synth-c6-order.mp3 — ラムネを二つください。 (ラムネおふたつください。) · Japanese synthesis
+synth-c6-ask.mp3 — 金魚すくいはどこですか？ (きんぎょすくいわどこですか？) · Japanese synthesis
+synth-c6-invite.mp3 — 一緒に花火を見ませんか？ (いっしょにはなびおみませんか？) · Japanese synthesis
+synth-c6-ann.mp3 — 午後七時から花火が始まります。 (ごごしちじからはなびがはじまります。) · Japanese synthesis
+synth-c6-reply.mp3 — 赤いちょうちんの下だよ！ (あかいちょうちんのしただよ！) · Japanese synthesis
+synth-c6-lost.mp3 — どこにいるの？ (どこにいるの？) · Japanese synthesis
+synth-c6-wish.mp3 — 日本語が上手になりますように。 (にほんごがじょうずになりますように。) · Japanese synthesis
+synth-c6-help.mp3 — まっすぐ行って、右です。 (まっすぐいって、みぎです。) · Japanese synthesis
+synth-c6-scoop.mp3 — 金魚すくい (きんぎょすくい) · Japanese synthesis
+synth-c6-ring.mp3 — 輪投げ (わなげ) · Japanese synthesis
+synth-c6-receipt.mp3 — 二つですね。 (ふたつですね。) · Japanese synthesis
+synth-c6-reply2.mp3 — そこにいてね。 (そこにいてね。) · Japanese synthesis
+synth-c6-reply3.mp3 — 写真を見たよ。 (しゃしんおみたよ。) · Japanese synthesis
+synth-c6-reply4.mp3 — あとで連絡するね。 (あとでれんらくするね。) · Japanese synthesis
+
+Chapter 7 synth-c7-{take,took,see,saw,went}.mp3: generated with Open JTalk,
+HTS Voice “Mei” normal, MMDAgent Project Team / Nagoya Institute of Technology,
+Department of Computer Science (2009–2013), CC BY 3.0.
+https://open-jtalk.sourceforge.net/ | https://creativecommons.org/licenses/by/3.0/
+The project ran synthesis for original lines, normalized levels, trimmed silence,
+and converted the output to mono MP3. No endorsement is implied.
+synth-tide-left.mp3 and synth-tide-right.mp3: original word clips synthesized with the same Open JTalk / HTS Voice “Mei” normal (CC BY 3.0) attribution above.
