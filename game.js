@@ -65,7 +65,7 @@ const actions={
  baghome:()=>[['拿起透明伞',()=>act('umbrella')]],
  street:()=>[['去屋檐下找人',()=>act('denji')],['进便利店',()=>act('shop')]],
 
- hungry:()=>[['去便利店',()=>act('shop')]],
+ hungry:()=>s.flags.buy?[['把饭团拿给电次',()=>act('denji')],['回雨巷',quiet]]:[['去便利店',()=>act('shop')]],
  spare:()=>[['去便利店',()=>act('shop')],['回公寓',()=>act('home')]],
  shop:()=>[['把饭团放进篮子',()=>act('rice')]],
  cart:()=>[['查看购物篮',cart],['去结账',()=>act('counter')]],
@@ -218,7 +218,7 @@ function act(id){if(isC8()){ch8.act(id);return}if(isC7()){ch7.act(id);return}if(
  case 'rice':add('onigiri');break;
  case 'milkShelf':add('gyunyu');break;
  case 'counter':cart(true);break;
- case 'street':room('street',s.flags.buy&&!s.flags.shared?'hungry':'street');break;
+ case 'street':room('street','street');if(s.flags.buy&&!s.flags.shared)act('denji');break;
  case 'home':room('home',s.flags.end?'end':s.flags.shared||s.flags.mat?'home':'start');break;
  case 'denjiHome':guest();break;
  case 'sleep':sleep();break;

@@ -143,7 +143,7 @@ function create({chapter6,take,S,el,b,show,close,put,say,room,learn,hint,audio,r
    c5ScoutBench:scoutActions('bench'),c5ScoutBridge:scoutActions('bridge'),
    c5Start:[['帮她拦住地图',meet],['先读公园告示',()=>lesson()]],
    c5Meet:[['把地图递给她',()=>say('c5Intro')]],c5Intro:[['记下联系方式',contact]],
-   c5Plan:[...(s().meeting?[['按约定去见明日香',appointment]]:[['用 KakaoTalk 约明日香',openInvite]]),['先看告示和日语提示',()=>lesson()],['先回公寓',home]],
+   c5Plan:[...(s().meeting?[['按约定去见明日香',appointment]]:[[(S().phone.asuka?.pending?.key==='asukaMorning'||S().phone.asuka?.pending?.key==='asukaEvening')?'查看明日香是否回信':'用 KakaoTalk 约明日香',openInvite]]),['先看告示和日语提示',()=>lesson()],['先回公寓',home]],
    c5Morning:[['往安静的长椅走',()=>spot('bench')],['去小桥看看',()=>spot('bridge')]],
    c5Evening:[['去长椅旁挡风',()=>spot('bench')],['去小桥看看光',()=>spot('bridge')]],
    c5TogetherBench:[['问她觉得这里怎么样',()=>say('c5Bench')],['拿起相机',()=>say('c5Camera')],['沿水边去小桥',()=>spot('bridge')]],

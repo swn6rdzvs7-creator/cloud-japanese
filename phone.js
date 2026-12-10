@@ -208,7 +208,7 @@ function create({S,put,fx,el,b,voice,hasVoice,refresh,study,invite,visit,railGui
   badge.setAttribute('aria-label',count+' 条未读消息');
  }
  function tick(draw=true){
-  const p=S().phone,scene=context('ig');
+  const p=S().phone,scene=context('ig'),meetingBefore=S().c5?.meeting;
   const newIg=seed(p.ig,scene),newKkt=seed(p.kkt,scene),newPhoto=capture(),newMio=S().c4?.done&&seed(p.mio,'mio'),newAsuka=S().c5?.met&&seed(p.asuka,context('asuka')),newBeam=S().c6?.entered&&seed(p.beam,context('beam'));
   let changed=newIg||newKkt||newPhoto||newMio||newAsuka||newBeam,sound=false;
   for(const d of [p.ig,p.kkt,p.mio,p.asuka,p.beam]){
@@ -221,6 +221,8 @@ function create({S,put,fx,el,b,voice,hasVoice,refresh,study,invite,visit,railGui
    }
   }
   if(changed){put();if(draw&&dlg.open){if(composing)redraw=true;else paint(false);}}if(sound)fx('phone');updateBadge();
+  // A delayed reply changes the park action list even if the phone is closed.
+  if(meetingBefore!==S().c5?.meeting)refresh();
  }
  function settleRead(){
   const items=state().messages.filter(m=>m.who==='npc'&&!m.seen);
@@ -248,7 +250,7 @@ function create({S,put,fx,el,b,voice,hasVoice,refresh,study,invite,visit,railGui
   d.pending={id:m.id,scene,key,readAt:Date.now()+(slow?9500:4500),replyAt:Date.now()+(slow?17000:9800)};
   d.draft='';d.attach=null;d.suggest=null;d.reply=null;pop=null;
   if(scene==='rain'&&app==='kkt'){S().flags.text=true;refresh();}
-  put();fx('tap');paint(true);
+  put();if(scene==='asuka')refresh();fx('tap');paint(true);
  }
  function snapshot(pic,key){
   if(key==='festEma'){
